@@ -1,0 +1,26 @@
+Notes on CSS-GRID.
+
+GUIDES USED:
+    https://css-tricks.com/snippets/css/complete-guide-grid/
+    https://www.w3schools.com/css/css_grid.asp
+
+**All grid items are counted USING BASE 1.
+
+
+TERMINOLOGY:
+    GRID CONTAINER:
+        parent of all grid items. display: grid is applied to this.
+    GRID ITEM:
+        (DIRECT) Children of grid container.
+    GROD LINE:
+        system of counting grid lines.
+            -column grid line: vertical
+            -row grid line: horizontal
+    GRID CELL:
+        Single space between 2 adjacent **ROW AND COLUMN** grid lines. (Think Single grid 'unit')
+    GRID TRACK:
+        Total space between 2 adjacent **ROW OR COLUMN** grid lines. (Think Row or column of grid)
+    GRID AREA:
+        Total area bounded by 4 grid lines. Composed of any number of cells. (Think box of many grid 'units')
+
+
