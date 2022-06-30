@@ -150,6 +150,40 @@ Notice how the changes committed in the dev branch still exist and are part of t
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 * * *
 
+## **Stash**
+Git stash is quintessential when working with multiple branches and might need to switch between the two. Stash stores the changes you have made to the working directory locally (/.git/refs/stash) and allows you to retrieve the changes when you need them. It allows you the save changes that you might need at a later stage, and is the fastest way to get your working directory clean while keeping changes intact. Use the following sequence to use `git stash`.
+```shell
+$ # Make changes in Branch A
+$ # Save all changes in current branch <A>
+$ git stash             # Stash changes
+$ git checkout <B>      # Switch to Branch B
+$ # Fix the bug in this branch
+$ git commit -am ""     # Commit changes made
+$ git checkout <A>      # Switch back to original branch
+$ git stash pop         # Retrieve stashed changes
+$ # Continue work on Branch A
+```
+
+Stashes are stored in a stack, and therefore have LIFO functionality, if you have multiple stashed it might be necessary to add a description when stashing changes, so when listing stashes you can differentiate them. To list stashes, use `list`, and to save stashed with a description, use `save <description>`.
+
+```shell
+$ git stash list        # List all stashes.
+stash@{0}: WIP on master: d7435644 Feat: configure graphql endpoint
+
+$ git stash save "I added a function that does something."
+Saved working directory and index state On master: I added a function that does something.
+$ git stash list
+stash@{0}: On master: I added a function that does something.
+stash@{1}: WIP on master: d7435644 Feat: configure graphql endpoint
+
+$ git stash pop stash@{1}       # Apply and remove the changes from the stash (Default to stash[0] <- latest)
+$ git stash apply stash@{1}     # Apply changes from the stash, but keep them stashed.
+```
+
+
+* * *
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+
 ## **Undo:**
 If you realize you made a mistake and have already committed, dont panic, you can use git's history to restore from a commit before the mistake. You can find the commit you want by checking the log:
 ```shell
