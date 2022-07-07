@@ -1,12 +1,12 @@
 # **Liquid Notes**
 ### Cole McAnelly | 6/4/2022
 
-Guides (Ranked):
-1. [Twilio Studio](https://www.twilio.com/docs/studio/user-guide/liquid-template-language)
-2. [Liquid Docs](https://shopify.github.io/liquid/)
-3. [Shopify Docs](https://shopify.dev/api/liquid)
-4. [Shopify Liquid Examples](https://shopify.github.io/liquid-code-examples/?shpxid=6782095f-88BB-4B77-7032-60B7D0DC6E10)
-5. [Shopify Liquid "Cheat Sheet"](https://www.shopify.com/partners/shopify-cheat-sheet?shpxid=6782095f-88BB-4B77-7032-60B7D0DC6E10)
+## Useful Guides
+- [Twilio Studio](https://www.twilio.com/docs/studio/user-guide/liquid-template-language)
+- [Liquid Docs](https://shopify.github.io/liquid/)
+- [Shopify Docs](https://shopify.dev/api/liquid)
+- [Shopify Liquid Examples](https://shopify.github.io/liquid-code-examples/?shpxid=6782095f-88BB-4B77-7032-60B7D0DC6E10)
+- [Shopify Liquid "Cheat Sheet"](https://www.shopify.com/partners/shopify-cheat-sheet?shpxid=6782095f-88BB-4B77-7032-60B7D0DC6E10)
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Syntax**
@@ -77,31 +77,31 @@ not produce any output when the template is rendered. This can be used to assign
 template.  
 
 Tags can be categorized into various types:
- - [Control Flow](Tags/ControlFlow#control-flow) 
+ - [Control Flow](./Tags/ControlFlow#control-flow) 
     = Conditional statements that decide which code gets executed: 
-   - [`if`](Tags/ControlFlow#if)
-   - [`unless`](Tags/ControlFlow#unless)
-   - [`elsif/else`](Tags/ControlFlow#elsif--else)
-   - [`case/when`](Tags/ControlFlow#case--when)
- - [Iteration](Tags/Iteration#iteration) 
+   - [`if`](./Tags/ControlFlow#if)
+   - [`unless`](./Tags/ControlFlow#unless)
+   - [`elsif/else`](./Tags/ControlFlow#elsif--else)
+   - [`case/when`](./Tags/ControlFlow#case--when)
+ - [Iteration](./Tags/Iteration#iteration) 
     = Repeatedly run blocks of code:
-   - [`for`](Tags/Iteration#for) 
-   - [`cycle`](Tags/Iteration#cycle) 
-   - [`tablerow`](Tags/Iteration#tablerow) 
- - [Template](Tags/Template#template) 
+   - [`for`](./Tags/Iteration#for) 
+   - [`cycle`](./Tags/Iteration#cycle) 
+   - [`tablerow`](./Tags/Iteration#tablerow) 
+ - [Template](./Tags/Template#template) 
     = Provide increased functionality to liquid code and means of establishing relations among other template files.
-   - [`comment`](Tags/Template#comment) 
-   - [`raw`](Tags/Template#raw) 
-   - [`liquid`](Tags/Template#liquid) 
-   - [`echo`](Tags/Template#echo) 
-   - [`render`](Tags/Template#render) 
+   - [`comment`](./Tags/Template#comment) 
+   - [`raw`](./Tags/Template#raw) 
+   - [`liquid`](./Tags/Template#liquid) 
+   - [`echo`](./Tags/Template#echo) 
+   - [`render`](./Tags/Template#render) 
    - ~~`include`~~ (deprecated, prefer `render`)
- - [Variable Assignment](Tags/VariableAssignment#variable-assignment) 
+ - [Variable Assignment](./Tags/VariableAssignment#variable-assignment) 
     = Create and store new liquid variables.
-   - [`assign`](Tags/VariableAssignment#assign)
-   - [`capture`](Tags/VariableAssignment#capture)
-   - [`increment`](Tags/VariableAssignment#increment)
-   - [`decrement`](Tags/VariableAssignment#decrement)
+   - [`assign`](./Tags/VariableAssignment#assign)
+   - [`capture`](./Tags/VariableAssignment#capture)
+   - [`increment`](./Tags/VariableAssignment#increment)
+   - [`decrement`](./Tags/VariableAssignment#decrement)
 
 * * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->

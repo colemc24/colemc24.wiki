@@ -1,7 +1,7 @@
 # **Shopify CLI**
 ### Cole McAnelly | 6/4/2022 | [Guide](https://shopify.dev/themes/tools/cli)
 
-The [Shopify CLI](https://shopify.dev/themes/tools/cli) can be used to develope, test, and preview themes in a local environment.
+The [Shopify CLI](https://shopify.dev/themes/tools/cli) can be used to develope, test, and preview themes in a local environment. Themes are developed by creating HTML templates with Shopify's [***Liquid Template Language***](liquid.md), which can be styled with [***CSS***](../WebDevNotes/css.md), and use ***JSON*** files to store settings and other data for your theme.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Core Commands**
