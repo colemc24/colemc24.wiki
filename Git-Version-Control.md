@@ -22,6 +22,7 @@
  - [Staging](#staging)
  - [Committing](#committing)
  - [Branches](#branches)
+ - [Stash](#stash)
  - [Undo](#undo)
  - [Remote](#remote-using-github)
  - [Contribution](#contribution)
@@ -155,7 +156,7 @@ Git stash is quintessential when working with multiple branches and might need t
 ```shell
 $ # Make changes in Branch A
 $ # Save all changes in current branch <A>
-$ git stash             # Stash changes
+$ git stash             # Stash changes [--include-untracked]
 $ git checkout <B>      # Switch to Branch B
 $ # Fix the bug in this branch
 $ git commit -am ""     # Commit changes made
