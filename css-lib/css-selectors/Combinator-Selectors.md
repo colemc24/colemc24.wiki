@@ -1,5 +1,3 @@
-# Combinators
-
 A combinator is something that explains the relationship between the selectors. A CSS selector and contain multiple simple selectors, between the simple selectors, we can include a combinator.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
@@ -20,7 +18,6 @@ The descendant selector matches all elements that are ***descendants*** of a spe
 <p>NOT BLUE</p>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## Child Selector (`>`)
 
@@ -42,7 +39,6 @@ The child selector selects all elements that are the ***direct children*** of a 
 <p>NOT YELLOW</p>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## Adjacent Sibling Selector (`+`)
 
@@ -61,7 +57,6 @@ The adjacent sibling selector is used to select an element that is ***directly a
 <p>NOT YELLOW</p>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## General Sibling Selector (`~`)
 
