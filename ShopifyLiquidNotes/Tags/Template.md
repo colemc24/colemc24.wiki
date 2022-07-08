@@ -1,5 +1,3 @@
-# **Template**
-
 These 'template' tags tell Liquid where to disable processing for comments or non-Liquid markup, and how to establish relations among template files. Overall adding more functionality and ease to liquid coding.
 
 <!-- -------------------------------------------------------------------------- LIQUID ------------------------------------------------------------------------- -->
@@ -23,7 +21,6 @@ endcase %}
 > Because only one set of `{%` and `%}` delimiters are used within a liquid tag, you ***cannot*** use `{{` and `}}` delimiters inside a `liquid` block, you must
 > `echo` instead.
 
-* * *
 <!-- -------------------------------------------------------------------------- ECHO -------------------------------------------------------------------------- -->
 ## **echo**
 Identical to using the double curly brace delimiters `{{` and `}}`, `echo` outputs and renders an expression in HTML and even supports [`filters`](../liquid#filters), except it works inside `liquid` tags.
@@ -37,7 +34,6 @@ endfor
 %}
 ```
 
-* * *
 <!-- ------------------------------------------------------------------------- RENDER -------------------------------------------------------------------------- -->
 ## **render**
 Inserts the rendered content of another template within the current template. The code within the included template ***does not*** have access to the variables assigned using [`variable tags`](VariableAssignment) within the template and, cannot be accessed by outside code.
@@ -71,7 +67,6 @@ Variables can be passed into the included file as parameters on the `render` tag
 ```
 > When using the `for` parameter, the [`forloop`](https://shopify.dev/api/liquid/objects/for-loops) object is accessible ***within the included template***.
 
-* * *
 <!-- ------------------------------------------------------------------------- COMMENT ------------------------------------------------------------------------- -->
 ## **comment**
 This tag allows you to leave unrendered code inside a liquid template. Any text between the tags will not be executed.
@@ -86,7 +81,6 @@ Anything you put between {% comment %} and {% endcomment %} tags
 is {{ verb }} into a comment.
 ```
 
-* * *
 <!-- --------------------------------------------------------------------------- RAW --------------------------------------------------------------------------- -->
 ## **raw**
 This tag temporarily disables tag processing. This is good when generating certain content that uses a conflicting syntax like Mustache or Handlebars.

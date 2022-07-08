@@ -1,5 +1,3 @@
-# **Iteration**
-
 These tags repeatedly run blocks of code, similar to many iterating functions in C/C++.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
@@ -47,7 +45,6 @@ Typically uses ```for variable in range/set/collection``` syntax. The available 
  - `range`
    - Defines a range of numbers to iterate through, and look like ```(start..end)```.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **cycle**
 Loops through a group of strings and prints them in the order that they were passed as arguments. Each time `cycle` is called the next string argument is printed, though it can only be used within for loops. 
@@ -70,7 +67,6 @@ Additionally, `cycle` accepts a "cycle group" argument in case you have multiple
 {% cycle 'group 2': 'one', 'two', 'three' %}   ==> two
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **tablerow**
 A loop that generates an HTML table. The loop must be wrapped in the opening and closing `<table></table>` HTML tags. The available [`tablerow`](https://shopify.dev/api/liquid/objects/tablerow) object can be used inside the tablerow loop tags to access attributes of its parent loop. 

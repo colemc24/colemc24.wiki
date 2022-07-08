@@ -1,6 +1,3 @@
-# **Liquid Notes**
-### Cole McAnelly | 6/4/2022
-
 ## Useful Guides
 - [Twilio Studio](https://www.twilio.com/docs/studio/user-guide/liquid-template-language)
 - [Liquid Docs](https://shopify.github.io/liquid/)
@@ -48,7 +45,6 @@ When tags have multiple logical operators, they are evaluated ***from right to l
 {% endif %}
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Objects**
 Liquid objects contain the content that is put into the template. In a theme template, objects are wrapped in double curly braces with the following syntax:
@@ -69,7 +65,6 @@ Liquid objects can be one of six types:
  - **`Array`**      = Direct indexing with `[]` brackets, indexing starts at 0. Negative value count from the end.
  - **`EmptyDrop`**  = Returned if a deleted object is accessed. Check existance of object: ```{% unless pages == empty %}```.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Tags**
 Tags create the logic and control flow for templates, the curly brace percentage delimiters ```{% %}``` and the code inside them do
@@ -103,7 +98,6 @@ Tags can be categorized into various types:
    - [`increment`](./Tags/VariableAssignment#increment)
    - [`decrement`](./Tags/VariableAssignment#decrement)
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Filters**
 Filters are incredibly useful tools that change the output of a Liquid object or variable, they are used within output tags ```{{}}``` ***or during variable assignment***, and are separated by the pipe character ```|```. Filters are the way to perform arithmetic and many other types of operations in liquid using filters like `plus`, `minus`, `times`, and even `divided_by`.
