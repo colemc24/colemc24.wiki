@@ -1,8 +1,3 @@
-# **Git Version Control**
-### Cole McAnelly | 6/1/2022 | [Guide](https://www.w3schools.com/git/default.asp?remote=github)
-
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-
 ## **Useful Links:**
  - [Guide: W3schools](https://www.w3schools.com/git/default.asp?remote=github)
  - [Guide: FreeCodeCamp](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/)
@@ -12,7 +7,6 @@
    - Get your profile ready for job applications
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Table of Contents:**
  - [Useful Links](#useful-links)
@@ -29,7 +23,6 @@
  - [SSH](#ssh)
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Uses:**
  - Keeps a FULL history of project on local storage
@@ -39,7 +32,6 @@
  - Collaboration: `clone` other people's code and develope
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Terminology:**
  - **`Repository`**   = Collection of source code (aka repo)
@@ -58,7 +50,6 @@
  - **`Fork`**         = Copy of a `repository`, useful when you want to contribute to someone else's project, or make your own based on theirs.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Workflow:**
 ```
@@ -75,7 +66,6 @@
       |                 |              |            |              |                 |              |                    |
 ```
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Staging:**
 Tell git to track changes made to specified files and stage them for `committing`.
@@ -87,7 +77,6 @@ $ git add -u    # Stage all modified/deleted files, takes additional directory a
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Committing:**
 Synchronize changes that have been staged to the `HEAD`, or the branch currently checked-out.
@@ -98,7 +87,6 @@ $ git commit -am    # Automatically stage and commit all tracked files (Not reco
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Branches:**
 Allow you to work on different parts asynchronously of a project without impacting the main branch.  
@@ -149,7 +137,6 @@ o--o--o-<         M*  <-- branch-<main> (HEAD)
 Notice how the changes committed in the dev branch still exist and are part of the `main` branch history.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Stash**
 Git stash is quintessential when working with multiple branches and might need to switch between the two. Stash stores the changes you have made to the working directory locally (/.git/refs/stash) and allows you to retrieve the changes when you need them. It allows you the save changes that you might need at a later stage, and is the fastest way to get your working directory clean while keeping changes intact. Use the following sequence to use `git stash`.
@@ -182,7 +169,6 @@ $ git stash apply stash@{1}     # Apply changes from the stash, but keep them st
 ```
 
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 
 ## **Undo:**
@@ -229,7 +215,6 @@ git commit --amend -m "message"
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Remote using GitHub:**
 Can be used to host code remotely for collaboration or a portfolio of projects. Can create a GitHub repository and set that repo as a remote 'upstream' of a branch in your directory. The default name of the main branch of a repo is `master`.  
@@ -254,7 +239,6 @@ $ git branch -r                 # List local branches
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **Contribution:**
 Can `fork` a repo from someone else to add that repo to my github account, then `clone` the repo to get access to the code.
@@ -269,7 +253,6 @@ $ git remote add origin MYURL       # Configure a remote origin to my fork repo.
  - `upstream`     = Source repository.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-* * *
 
 ## **SSH:**
 Use this [guide.](https://www.w3schools.com/git/git_security_ssh.asp?remote=github)  
