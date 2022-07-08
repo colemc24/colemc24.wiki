@@ -1,4 +1,4 @@
-<details><summary><a><h3>Test</h3></a></summary>
+<details><summary><a><h4>Test</h4></a></summary>
 <p>
 This is a test
 </p></details>
