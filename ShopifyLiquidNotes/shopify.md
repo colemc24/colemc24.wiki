@@ -1,7 +1,7 @@
 # **Shopify CLI**
 ### Cole McAnelly | 6/4/2022 | [Guide](https://shopify.dev/themes/tools/cli)
 
-The [Shopify CLI](https://shopify.dev/themes/tools/cli) can be used to develope, test, and preview themes in a local environment. Themes are developed by creating HTML templates with Shopify's [***Liquid Template Language***](liquid.md), which can be styled with [***CSS***](../WebDevNotes/css.md), and use ***JSON*** files to store settings and other data for your theme.
+The [Shopify CLI](https://shopify.dev/themes/tools/cli) can be used to develope, test, and preview themes in a local environment. Themes are developed by creating HTML templates with Shopify's [***Liquid Template Language***](Liquid-Template-Language.md), which can be styled with [***CSS***](../WebDevNotes/css.md), and use ***JSON*** files to store settings and other data for your theme.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Core Commands**
@@ -96,7 +96,7 @@ $ git push
 * * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 # **Theme Developement:**
-[`Liquid`](liquid.md) is an open-source templating language created by Shopify and written in Ruby specifically for creating templates.  
+[`Liquid`](Liquid-Template-Language.md) is an open-source templating language created by Shopify and written in Ruby specifically for creating templates.  
 Shopify Theme [Documentation](https://shopify.dev/themes) can be useful for developing themes, and the 
 [Shopify Theme Inpector](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp) for 
 Chrome is useful in visualizing the code you write. You should follow these guidelines to make developement easier:
@@ -116,7 +116,7 @@ four groups and are responsible for loading and managing `dynamic` content for y
 * * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Templates:**
-Can make templates using `JSON` or [`Liquid`](liquid.md).
+Can make templates using `JSON` or [`Liquid`](Liquid-Template-Language.md).
 
 **JSON:**  
  - Give you more flexibility to add, remove, and reorder sections, including app sections.
@@ -157,7 +157,7 @@ Locales = A set of JSON files that control the translations of text strings used
 * * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Using Liquid:**
-[`Liquid`](liquid.md) is used to expose backend data to the front end and to render page templates (Sounds similar to javascript).  
+[`Liquid`](Liquid-Template-Language.md) is used to expose backend data to the front end and to render page templates (Sounds similar to javascript).  
 It facilitates a safe, customer-facing gateway to pass data to the front-end interface of each shopify store.  
 It is safe because Liquid objects are immutable, and therefore data can only pass one way.  
 > There are a lot of resources online to help you learn more about liquid.  
