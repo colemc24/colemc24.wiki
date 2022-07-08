@@ -1,119 +1,26 @@
-# **Shopify CLI**
-### Cole McAnelly | 6/4/2022 | [Guide](https://shopify.dev/themes/tools/cli)
-
-The [Shopify CLI](https://shopify.dev/themes/tools/cli) can be used to develope, test, and preview themes in a local environment. Themes are developed by creating HTML templates with Shopify's [***Liquid Template Language***](Liquid-Template-Language.md), which can be styled with [***CSS***](../WebDevNotes/css.md), and use ***JSON*** files to store settings and other data for your theme.
-
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Core Commands**
-
-### Install and Setup
-```shell
-$ gem install shopify-cli                   # Use RubyGems to install Shopify CLI
-$ gem update shopify-cli                    # Use RubyGems to upgrade shofiy CLI
-$ shopify version                           # Returns version number
-$ shopify theme init [ NAME ] [ -u <URL> ]  # Clones Git repo to work on, default is 'Dawn' theme.
-```
-
-### Help
-```shell
-$ shopify help            # -h and --help work too
-$ shopify help [command]  # Help for specific command
-$ shopify [command] -h    # Alternative
-```
-
-### Log in/out
-```shell
-$ shopify login [--store <DOMAIN>]    # Also accepts [store_name] (prefix)
-$ shopify whoami                      # Determines which partner organization you're logged in to (as staff if applicable).
-$ shopify store                       # Displays the store you are currently logged in to
-$ shopify switch [--store <DOMAIN>]   # Switch between stores without logging in and out again
-$ shopify logout                      # Log out of store
-```
-
-* * *
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Testing**
-
-### Populate
-Adds random example data to your store for testing you app or theme's behavior; can choose which type of data to populate and how many to create.
-```shell
-$ shopify populate [ products | customers | draftorders ] [ --count <NUMBER> ]  # Default: creates 5 records
-```
- - `products` = Creates products with a title and price for your store.
- - `customers` = Creates customers with a name for your store.
- - `draftorders` = Creates draft orders with one custom item for your store.
-
-### Developement Themes
-A developement theme is a temporary, hidden theme connected to the store you are working on, allowing you to use that store's data for local testing. Developement themes are ***deleted upon logout***, to get a link that can be used after log out either `share` your theme or `push` it to an unpublished theme in the store.
-```shell
-$ shopify theme serve [ ROOT ] [ options]  # '--port=<PORT>' to specify the port to preveiw to
-```
-Which returns the following:
- - An IP Address link to preview the changes you make, which will hot-reload small changes and automatically refresh for larger ones (only available in Chrome).
- - A link to the shopify theme editor
- - A preview link that you can share with others
-
-### Publication
-```shell
-$ shopify theme check                   # Check code for errors and ensure that it meets theme guidelines.
-$ shopify theme list                    # List the themes in your store along with IDs and statuses (live, unpublished, etc).
-$ shopify theme open                    # Returns links that let you preview the specified theme
-$ shopify theme pull                    # Retrieves theme files for specified Shopify store
-$ shopify theme push                    # Uploads your local theme files to Shopify library
-$ shopify theme share                   # Uploads your theme as a new, unpublished theme in your store library (random name)
-$ shopify theme publish [ THEME_ID ]    # Publishes an unpublished theme from your theme library. Skip confirm with -f
-```
-
-* * *
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Staying up to date with Dawn changes:**
-
-Say you're building a new theme off Dawn but you still want to be able to pull in the latest changes, you can add a remote `upstream` pointing to this Dawn repository.
-
-1. Navigate to your local theme folder.
-2. Verify the list of remotes and validate that you have both an `origin` and `upstream`:
-```shell
-$ git remote -v
-```
-3. If you don't see an `upstream`, you can add one that points to Shopify's Dawn repository:
-```shell
-$ git remote add upstream https://github.com/Shopify/dawn.git
-```
-4. Pull in the latest Dawn changes into your repository:
-```shell
-$ git fetch upstream
-$ git pull upstream main
-```
-
-* * *
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Updating store Theme:**
-Use git to `push` changes to GitHub, since it is connected to shopify, the store will automatically update.
-```shell
-$ git push
-```
-
-* * *
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-# **Theme Developement:**
-[`Liquid`](Liquid-Template-Language.md) is an open-source templating language created by Shopify and written in Ruby specifically for creating templates.  
-Shopify Theme [Documentation](https://shopify.dev/themes) can be useful for developing themes, and the 
-[Shopify Theme Inpector](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp) for 
-Chrome is useful in visualizing the code you write. You should follow these guidelines to make developement easier:
-1. Use a starter theme (like Dawn).
-2. Use the Shopify CLI.
-3. Use Shopify GitHub integration
+Shopify themes are developed by creating HTML templates with Shopify's [***Liquid Template Language***](/ShopifyLiquidNotes/Liquid-Template-Language.md), which can be styled with [***CSS***](../WebDevNotes/css.md), and use ***JSON*** files to store settings and other data for your theme. [***Liquid***](/ShopifyLiquidNotes/Liquid-Template-Language.md) is an open-source templating language created by Shopify and written in Ruby specifically for creating templates. 
 
 A shopify theme is a combination of different templates and other assets like images, CSS, 
 and JavaScript files that work together to set up the user experience of your store. These template files are divided into 
-four groups and are responsible for loading and managing `dynamic` content for your store:
+four groups and are responsible for loading and managing *"dynamic"*  content for your store:
 
 1. Layouts
 2. Template
 3. Sections
 4. Snippets
 
-* * *
+You should follow these guidelines to make theme developement easier:
+1. Use a starter theme (like Dawn).
+2. Use the Shopify CLI.
+3. Use Shopify GitHub integration
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+## Useful Links
+ - [Shopify Theme Documentation](https://shopify.dev/themes)
+ - [Shopify Theme Inpector](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp) (Chrome Extension)
+ - [Shopify CLI](/ShopifyLiquidNotes/Shopify-Command-Line-Interface-(CLI).md) can be used to develope, test, and preview themes in a local environment.  
+
+
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Templates:**
 Can make templates using `JSON` or [`Liquid`](Liquid-Template-Language.md).
@@ -127,7 +34,6 @@ Can make templates using `JSON` or [`Liquid`](Liquid-Template-Language.md).
  - Allows you to leverage sections to output content.
  - Sections defined in these liquid templates will be, ironically, `static`. (literally the opposite of liquid).
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Theme Layouts:**
 The "theme.liquid" is the file for shopify layouts. It remains active until a user visits the checkout page. Define the outer 
@@ -143,7 +49,6 @@ The templates/ directory contains liquid/JSON files of different pages in your s
  - "*password.liquid*" is only seen when visitors view your storefront while the password is enabled on the online store channel.
  - Alternate templates can be created for more customizability
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Assets, Config, and Locales:**
 
@@ -154,7 +59,6 @@ Config  = Provides options as "settings" which configure the global elements of 
 
 Locales = A set of JSON files that control the translations of text strings used in a theme template file.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Using Liquid:**
 [`Liquid`](Liquid-Template-Language.md) is used to expose backend data to the front end and to render page templates (Sounds similar to javascript).  
@@ -164,7 +68,6 @@ It is safe because Liquid objects are immutable, and therefore data can only pas
 > [Getting Started with Liquid](https://www.shopify.com/partners/guides/learning-liquid) and the [Shopify Dev](https://shopify.dev/api/liquid) are two great places
 > to start.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Building with Sections:**
 *Sections* are modular, customizable elements of a page, that can be statically included in a theme's templates (header, footer, etc)  
@@ -179,7 +82,6 @@ By using the theme editor, marchants can assemble **pre-made** components into c
 
 *Blocks* are essentiall sub-sections, they have their own settings and can be modularly and dynamically added, just like sections.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Key Pages:**
 Unless otherwise specified, all pages use the "theme.liquid" layout file as a container for its contents.
