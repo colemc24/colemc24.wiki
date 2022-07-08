@@ -1,5 +1,4 @@
-# **JavaScript Notes**
-### Cole McAnelly | 5/26/2022 | [Guide](https://www.w3schools.com/js/default.asp)
+### [Guide](https://www.w3schools.com/js/default.asp)
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 
@@ -21,7 +20,6 @@ let word = new String("hello world");   // Do not do this!
  - Always immutable
  - Can use RegEx for searching
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **[Numbers](https://www.w3schools.com/jsref/jsref_obj_number.asp)**
 
@@ -62,7 +60,6 @@ x = -2 / 0;     // -Infinity
 let x = 0xFF;
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **[Array](https://www.w3schools.com/jsref/jsref_obj_array.asp)**
 Arrays are a reference, so ***always*** use the `const` keyword when creating because the reference will always be constant, the data is always mutable. Do not use `new` keyword, it will impact perfomance. Elements can be accessed using numeric indeces and brackets `[]` like in C, but cannot be accessed using strings as you would with a hash table, if a string is used JS will redefine to an object. Arrays can have variables of many different types in an array, very similar to a `struct` in C/C++. There are many built-in methods and attributes that can be used when working with arrays.
@@ -75,12 +72,10 @@ for (let i = 0; i < 4; ++i) {...}   // Manually build indexing 'for' loop
 myarr.forEach(function);            // Built in forEach member function to iterate through all items
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Dates**
 Dates are always objects, declared with `const`; even though time continues, the data remains constant.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Loops**:
 Reduce using accessors, declarations, and calcuations inside loops; every operation slows the iteration down.
@@ -91,7 +86,6 @@ let len = arr.length;                   // Declare a variable with the property 
 for (let i = 0; i < len; i++)           // GOOD: doesn't repeatedly call the property
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Objects**
 In JavaScript, almost everything is an 'object'--even numbers, booleans, and strings can be objects if defined using the `new` keyword.  
@@ -117,7 +111,6 @@ console.log(person.fullName);       // Same as person.fullName(), but provides s
 ```
 > For multiple objects with the same types of properties, create an object template using `class`.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Classes**:
 A JS Class, created with the keyword `class`, is essentially a template for an object which can define properties/methods for an object and be used to create objects. A *constructor* (`constructor()`) is required for every class, if one is not provided an empty constructor will be created. Keywords `get` and `set` can be used in classes, just like with objects, and it is common practice to put an underscore `_` in front of internal variable names so that getters and setters can be named accordingly. Methods with the keyword `static` cannot be called on any objects created by the class, but rather only called on the class itself.
@@ -135,7 +128,6 @@ console.log("This doesn't:", rav4.def());       // INVALID: Called on an object
 
 JavaScript Classes also support inheritance which can be used with the `extends` keyword; all methods from the parent will be inherited and can be accessed with the keyword `this`. The `super()` method will call the `constructor` of the parent class.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Functions**
 JavaScript functions are defined with the `function` keyword, and you can use either ***function declarations*** or ***function expressions***:
@@ -172,7 +164,6 @@ const add = (function () {
 })(); // <-- self invoking
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Asynchronous JS**
     CALLBACKS:

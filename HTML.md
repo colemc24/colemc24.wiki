@@ -1,9 +1,8 @@
-# **HTML Notes**
-### Cole McAnelly | 5/26/2022 | [Guide](https://www.w3schools.com/html/html_intro.asp)
+### [Guide](https://www.w3schools.com/html/html_intro.asp)
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 
-HTML, or "*Hyper Text Markup Language*", is the standard markup language for creating web pages, and is primarily focused on describing the content on the web page, rather than how it looks, which is better suited for [CSS](css.md). HTML consists of elements, which are declared with various opening `<>` and closing tags `</>`, which essentially just tell the browser what kind of content is between that set of tags. In fact, this page (written in markdown `.md`) is a good example of what you can do with HTML, as markdown is just html with shorter notation and a few styles applied. HTML will feel similar to someone who has used any word processor before, just instead of using buttons to define content, you will use tags on either side of that content.  
+HTML, or *"Hyper Text Markup Language"*, is the standard markup language for creating web pages, and is primarily focused on describing the content on the web page, rather than how it looks, which is better suited for [CSS](css.md). HTML consists of elements, which are declared with various opening `<>` and closing tags `</>`, which essentially just tell the browser what kind of content is between that set of tags. In fact, this page (written in markdown `.md`) is a good example of what you can do with HTML, as markdown is just html with shorter notation and a few styles applied. HTML will feel similar to someone who has used any word processor before, just instead of using buttons to define content, you will use tags on either side of that content.  
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Basic**
@@ -32,7 +31,6 @@ All HTML documents must start with a document type declaration, to tell the brow
 
 You can view any pages source HTML with the 'inspect element' command, which is `F12` on most keyboards.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Elements**
 
@@ -45,7 +43,6 @@ An HTML element is defined by a start tag, some content, and an end tag. Some el
 
 > For a complete list of all available HTML tags, visit this [HTML Tag Reference](https://www.w3schools.com/tags/default.asp).
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Attributes**
 
@@ -73,7 +70,6 @@ Headings `<h1>` always have some whitespace before and after each elements, and 
  - `<sub>` = Subscript text
  - `<sup>` = Superscript text
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Favicon**
 
@@ -85,7 +81,6 @@ A favicon is a small image displayed next to the title in the browser tab, any i
 </head>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Block and Inline Elements**
 
@@ -97,7 +92,6 @@ Depending on what type of element it is, every HTML element has a default displa
 
 > Inline elements cannot contain block elements
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Classes**
 
@@ -120,7 +114,6 @@ The `class` attribute can be used to create identical styled elements. Multiple 
 
 HTML elements can even belong to more than 1 class which will style the element according to both classes, to do so just seperate the class names with a space in the `class` attribute of the element.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **IDs**
 
@@ -145,7 +138,6 @@ The HTML `id` attribute is used to specify a unique id for ***one*** html elemen
 <h2 id="city-b">Paris</h2>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Head**
 
@@ -186,7 +178,6 @@ The HTML `<head>` element is placed between the `<html>` tag and the `<body>` ta
 </body>
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Responsive**
 For more information about Responsive Web Design please check out the section in my notes about [CSS](css.md)
@@ -209,7 +200,6 @@ Using media queries you can completely change the way a page looks on different 
 
 > Personal Thought: Probably easier to design for mobile first, and write HTML accordingly, as mobile will have everything inline-centered and no columns, just like HTML. After that use CSS to style the sections of HTML to look good on desktop.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Semantics**
 
@@ -236,7 +226,6 @@ Among block-level semantic tags, there are 2 main types: 'Sectioning elements', 
    - `<summary>` = Defines visible heading for a `<details>` element
    - `<time>` = Defines a date/time
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Entities**
 
@@ -248,7 +237,6 @@ Some characters are reserved for HTML, like the `<` and `>` characters, if you w
 ```
 To display a less than sign `<` we would write `&lt;` or `&#60;`, preferably the number variant, as some browsers struggle with supporting all entity names.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## ****
 

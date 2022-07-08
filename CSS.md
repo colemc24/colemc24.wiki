@@ -1,5 +1,4 @@
-# **CSS Notes**
-### Cole McAnelly | 5/26/2022 | [Guide](https://www.w3schools.com/css/css_intro.asp)
+### [Guide](https://www.w3schools.com/css/css_intro.asp)
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 
@@ -20,7 +19,6 @@ p {
 }
 ```
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Selectors**
 
@@ -32,7 +30,6 @@ A CSS *selector* selects the HTML element(s) you want to style, and can be divid
  - [Pseudo-elements Selectors](./css-selectors/pseudo-element.md) = Select and style a part of an element
  - [Attribute Selectors](./css-selectors/attribute.md) = Select elements based on an attribute or attribute value
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Styles**
 
@@ -79,6 +76,5 @@ Almost every HTML element can be customized in so many different ways, a few of 
 
 > The 'box-model' refers to the collective idea of using *margins*, *borders*, *padding*, and content to affect the overall size of an element.
 
-* * *
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## ****
