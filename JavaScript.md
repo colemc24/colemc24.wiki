@@ -1,39 +1,26 @@
-### [Guide](https://www.w3schools.com/js/default.asp)
-
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+[![Guide W3Schools][guide-img]][guide-url]
+[![JS Reference][ref-img]][ref-url]
 
 JavaScript is the worlds most popular programming language and used for the web. It is a scripting language with almost no limit on what it can be used for, and throughout the years many ***many*** tools--like runtimes, APIs, and libraries--have been created to extend more functionality to JavaScript. One such example is [NodeJS]() which is an event-driven asynchronous JavaScript runtime, typically used to handle back-end page requests and other, non-visible operations. Other examples of JavaScript APIs include [Vue](), [Angular](), and [React](), which are geared towards front-end design and visual page elements.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **[Strings](https://www.w3schools.com/jsref/jsref_obj_string.asp)**
+## Strings
 
-Declaration made with 'let', 'var', or 'const':
-```js
-let mystr = "hello world";
-```
-Do not use `new` keyword to create string objects:
-```js
-let word = new String("hello world");   // Do not do this!
-```
- - Various methods
- - Can use [string template literals](https://www.w3schools.com/js/tryit.asp?filename=tryjs_templates_html) to write HTML templates. 
- - Always immutable
- - Can use RegEx for searching
+JavaScript strings are primitive character strings created by literals, and can be used to template HTML sections, output to the terminal, perform arithmetic operations, and even be searched using Regular Expressions (RegEx). Strings are declared using the keywords `let`, `var`, or `const`, strings objects are redundant and slow, and therefore you should not declare them with the `new` keyword, which would slow down processing time. Strings **immutable** and all string operations actually create a new string with the result.
 
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **[Numbers](https://www.w3schools.com/jsref/jsref_obj_number.asp)**
-
-Always 64bit floating points.  
-Declaration identical to strings.
 ```js
-let mynum = 24;     // Do not use 'new' to create number objects
+let mystr = "hello world";              // Do this ...
+let word = new String("hello world");   // Not this!
 ```
 
-Can easily convert to a string with a universal internal method:
+[String template literals](https://www.w3schools.com/js/tryit.asp?filename=tryjs_templates_html) allow you to output variables into strings, which can be useful when writing HTML templates.
+
 ```js
-this.toString(x)  // universal object method
+let user_name = "Cole";
+let my_greeting = `<span>Hello ${user_name}!</span>`;   // String template
 ```
-JavaScript will convert `strings` to `numbers` for all numeric operations, except plus (`+`) as it is used for concatenation:
+
+JavaScript will convert `strings` to `numbers` for all numeric operations, except plus (`+`) as it is used for string concatenation:
 ```js
 let x = "100";      // string
 let y = "10";       // string
@@ -44,41 +31,63 @@ let z = x ** y;     // z === 100^10
 let z = x - y;      // z === 90
 let z = x + y;      // z === "10010" (concatenation)
 ```
-### Other Number Properties:
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+## Numbers
+
+JavaScript Numbers are always 64bit floating point values and are declared identically to strings, as they are a primitive value typically created from literals too. Most JS values have an internal method `.toString()` to convert the value to a string.
+
+```js
+let mynum = 24;     // Do not use 'new' to create number objects
+this.toString(x)    // Universal object method
+```
+
+### Properties:
+
  - Not a number: `NaN`
+
 ```js
 isNaN();        // True if not a number
 typeof NaN;     // Number
 ```
+
  - Infinity: `POSITIVE_INFINITY` and `NEGATIVE_INFINITY`. Returned on Overflow
+
 ```js
-x = 2 / 0;      // Infinity
-x = -2 / 0;     // -Infinity
+x = 2 / 0;      // returns:  Infinity
+x = -2 / 0;     // returns: -Infinity
 ```
+
  - Hexadecimal (Hex): 0-F proceeded by 0x.
+
 ```js
-let x = 0xFF;
+let x = 0xFF;   // 255
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **[Array](https://www.w3schools.com/jsref/jsref_obj_array.asp)**
-Arrays are a reference, so ***always*** use the `const` keyword when creating because the reference will always be constant, the data is always mutable. Do not use `new` keyword, it will impact perfomance. Elements can be accessed using numeric indeces and brackets `[]` like in C, but cannot be accessed using strings as you would with a hash table, if a string is used JS will redefine to an object. Arrays can have variables of many different types in an array, very similar to a `struct` in C/C++. There are many built-in methods and attributes that can be used when working with arrays.
+## Arrays
+
+Arrays are references, so you should ***always*** use the `const` keyword when declaring them; the reference will remain constant but the data is mutable. Do not use the `new` keyword: it will impact perfomance. Elements can be accessed using numeric indeces with brackets `[]` like in C, but not with a string as you would with a hash table, if a string is used, JS will redefine the array to an object. Arrays can have variables of many different types in an array, very similar to a `struct` in C/C++. There are many built-in methods and attributes that can be used when working with arrays.
+
 ```js
-const myarr = [2020, 2021, 2022, 2023, 2024];
-let len = myarr.length;             // Built in property
-myarr[len] = 5;                     // Appends '5' to the back of the array
-myarr.push(5);                      // Built in member function to append value to array
-for (let i = 0; i < 4; ++i) {...}   // Manually build indexing 'for' loop
-myarr.forEach(function);            // Built in forEach member function to iterate through all items
+const myarr = [2020, 2021, 2022, 2023, 2024];   // A-A-A WHOOP!
+let len = myarr.length;                         // Built in property
+myarr[len] = 2025;                              // Appends '2025' to the back of the array
+myarr.push(2025);                               // Built in member function to append value to array
+for (let i = 0; i < len; ++i) {...}             // Manually build indexing 'for' loop
+myarr.forEach(function);                        // Built in forEach member function to iterate through all items
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 ## **Dates**
-Dates are always objects, declared with `const`; even though time continues, the data remains constant.
+
+Dates are always objects, declared with `const`; even though time continues the value remains constant.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Loops**:
-Reduce using accessors, declarations, and calcuations inside loops; every operation slows the iteration down.
+## Loops
+
+Reduce accessing/declarating variables, and any calcuations inside loops when possible; every operation slows down iteration time.
+
 ```js
 for (let i = 0; i < arr.length; i++)    // BAD: calls length property every iteration
 
@@ -87,11 +96,12 @@ for (let i = 0; i < len; i++)           // GOOD: doesn't repeatedly call the pro
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Objects**
-In JavaScript, almost everything is an 'object'--even numbers, booleans, and strings can be objects if defined using the `new` keyword.  
-'Object Literals' are variables that can contain multiple values using `key : value` pairs, and are declared using the `const` keyword, just as with an `array`. Like with arrays, the reference to the object is always constant, but the data is ***always*** mutable. Because objects are references, using the type comparison operator, `===`, will always return `false`. Similar to a `struct` in C/C++, attributes do not exist if they have not been declared using the `key : value` syntax, and objects can have internal methods.  
+## Objects
 
-Properties of an object are ***created and accessed*** by 2 ways: either the 'dot notation' `object.property`, or like you would access a hash table in C `object["key"]`. 'Getters' and 'setters' can also be declared with the `get` and `set` keywords, but are more commonly used for [classes](#classes):
+In JavaScript, almost everything is an "object"--even numbers, booleans, and strings can be objects if defined using the `new` keyword. "Object Literals" are simply variables that are explicitely declared from a value, and can even contain multiple values by declaring `key : value` pairs. Just like with an `array`, objects are always declared using the `const` keyword and are simply a reference to the object, while the data remains mutable; because of this, the type comparison operator, `===`, will always return `false`. Object attributes do not exist if they have not been declared, and you can create internal methods like "getters" and "setters", just like a `struct` in C/C++.
+
+Properties of an object can be both ***created*** and ***accessed*** 2 different ways; either the 'dot notation' `object.property`, or like you would access a hashmap in C++ `object["key"]`. 'Getters' and 'setters' can also be declared with the `get` and `set` keywords, but are more commonly used for [classes](#classes).
+
 ```js
 const person = {
     _firstName: "John",
@@ -109,16 +119,20 @@ const person = {
 person.lastName = "Doe";
 console.log(person.fullName);       // Same as person.fullName(), but provides simpler syntax
 ```
-> For multiple objects with the same types of properties, create an object template using `class`.
+
+> Object literals are best suited for explicitely declared, singular objects, and cannot be easily turned into a template.
+>
+> For multiple objects with the same properties, create an object template using a `class`.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Classes**:
-A JS Class, created with the keyword `class`, is essentially a template for an object which can define properties/methods for an object and be used to create objects. A *constructor* (`constructor()`) is required for every class, if one is not provided an empty constructor will be created. Keywords `get` and `set` can be used in classes, just like with objects, and it is common practice to put an underscore `_` in front of internal variable names so that getters and setters can be named accordingly. Methods with the keyword `static` cannot be called on any objects created by the class, but rather only called on the class itself.
+## Classes:
+
+A JS Class, created with the keyword `class`, is essentially a template for an object which can define properties/methods for an object and be used to create objects. A *constructor*, `constructor()`, is required for every class, if one is not provided an empty constructor will be created. Keywords `get` and `set` can be used in classes, just like with objects, and it is common practice to put an underscore `_` in front of any internal variable names so that getters and setters can be named appropriately. Methods with the keyword `static` cannot be called by any objects created by the class, but rather only called with the class name itself.
 
 ```js
 class Car {
     constructor(color) { this.color = color; }
-    static def() { return "Cars are use to get from location to location faster and more comfortably"; }
+    static def() { return "Cars are used to get from location to location faster and more comfortably"; }
 }
 
 let rav4 = new Car("silver");
@@ -126,96 +140,131 @@ console.log("This works:", Car.def());          // VALID: Called on the original
 console.log("This doesn't:", rav4.def());       // INVALID: Called on an object
 ```
 
-JavaScript Classes also support inheritance which can be used with the `extends` keyword; all methods from the parent will be inherited and can be accessed with the keyword `this`. The `super()` method will call the `constructor` of the parent class.
+JavaScript Classes also support inheritance, which can be used with the `extends` keyword; all methods from the parent will be inherited and can be accessed with the keyword `this`. The `super()` method will call the `constructor` of the parent class.
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Functions**
+## Functions
+
 JavaScript functions are defined with the `function` keyword, and you can use either ***function declarations*** or ***function expressions***:
+
  - Function Declarations have the following syntax:
+
 ```js
-function foo(param) {
-    // code to execute
-}
+function foo(param) { /* do something */ }
 ```
- - Function Expressions store a function in a variable, after initialization the variable name can be used to call the function.
+
+ - Function Expressions store an "anonymous" function in a variable, after initialization the variable name can be used to call the function.
+
 ```js
-let foo = function(param) {
-    // code to execute
-}
+let foo = function(param) { /* do something */ }
 ```
+
+| **Function Declaration**             | **Function Expression**                      |
+|--------------------------------------|----------------------------------------------|
+| Allow [Hoisting](#function-hoisting) | Anonymous                                    |
+| Global Scope                         | [Arrow Function Syntax](#arrow-functions)    |
+|                                      | Allow [Self-Invoking](#self-invoking) (IIFE) |
+
+### Function Hoisting
+
+Function hoisting refers to the concept of a function being lifted to a global scope. This means the function is 'hoisted' to the top of its scope, and can be called before and after it is defined. A function that is not hoisted can only be called after it has been declared and defined as you would expect. Hoisting is done by the interpreter and essentially just rearranges your code to be more suited for execution.
 
 ### Arrow Functions
-A new addtion to JavaScript is that of 'arrow functions' `() => {}` which provide shorter syntax to function declarations, and give `this` different functionality.
- - Default function: `this` refers to the object that called the function
- - Arrow function:  `this` refers to the object that defined the arrow function.
 
-### Self-Invoking
-Functions can also be `self-invoking` which means that they will be started automatically, without being called. Function expressions will execute automatically if the expression is followed by parenthesis `()`. You cannot self-invoke a function declaration, only anonymous functions.
+A recent addition to JavaScript is that of *"arrow functions"*, `() => {}`, which allow for shorter syntax than normal function expressions, and provide different functionality to `this`.
+
+ - Default function: `this` refers to the object that called the function (window, document, button, etc).
+ - Arrow function:  `this` refers to the object that defined the arrow function (window).
+
+### Self-Invoking (IIFE)
+
+Functions can also be *"self-invoking"* which means that they will be executed automatically, as soon as the function is defined, without being called. The term **Immediately Invoked Function Expression (IIFE)** is another, and perhaps more descriptive, term for a self invoking function: only function expressions can be self-invoking, function declarations cannot be made to self-invoke. Function Expressions will become IIFEs and execute automatically if the expression is **enclosed** and **followed** by parenthesis `(() => {})()`.
+
 ```js
-let foo = (function () { do this })()   // called automatically
+let foo = (function () { /* automatically do something */ })();
 ```
 
 ### Closure
-Function `closure` allows for global variables to be made private by declaring a function that returns a new function's definition. This allows for variable initialization inside the outer function and then used in the innner function without needing to create global variables.
+
+Function "closure" allows for a function to return a different function with different functionality. This principle can be applied to allow global variables to be made private by declaring a function that returns a new function's definition. This allows for variable initialization inside the outer function and then used in the innner function without needing to create global variables.
+
 ```js
-const add = (function () {
+const increment = (function () {
     let counter = 0;                                    // Defines local variable in first iteration (self-invoked).
-    return function () { counter += 1; return counter } // Returns definition to new function with different functionality.
+    return function () { return ++counter }             // Returns definition to new function with different functionality.
 })(); // <-- self invoking
 ```
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## **Asynchronous JS**
-    CALLBACKS:
-        Pass one function as an argument into another.
-        Allows the script to run the function after calculation has finished in the first function.
-        Do not use parenthesis when passing callback function as argument.
-        More useful in asynchronous functions. (waiting for file to load, etc.)
-    ASYNCHRONOUS:
-        Typically combined with callbacks.
-        Can be used to simutaneously execute code, instead of proceedurally.
-        ex. setTimeout(func, time(ms))  -> func is a callback function, and setTimeout is a non-blocking event
-            This means that the rest of the code can continue to proceedurally execute while it waits for the time to finish counting down, or stack is empty.
-            (doesn't block execution of code)
-        Can be used to call external APIs that are unreliable or take a long time, without "freezing" the application while it waits for the API.
-    PROMISES:
-        Links "producing code" to "consuming code"
-            "Producing code"  ==> code that can take some time.
-            "Consuming code"  ==> code that must wait for the result.
-        3 States of a Promise:
-            - .state = "Pending"    .result = undefined
-            - .state = "Fulfilled"  .result = a result value
-            - .state = "Rejected"   .result = an error object
-        Syntax:
-            let myPromise = new Promise(function(myResolve, myReject) {
-                ... producing code ...
-                
-                myResolve();    // when successful
-                myReject();     // when error
-            });
-            // Consuming code (Must wait for fulfilled promise)
-            myPromise.then(
-                function(value) { ... code if successful ... }
-                function(error) { ... code if some error ... }
-            );
-    ASYNC: https://www.w3schools.com/js/js_async.asp
-        'async' => returns a promise.
-        ex.
-            async function myFunction() { return "hello"; }             <-- same
-            function myFunction() { return Promise.resolve("hello"); }  <-'
+## Asynchronous JS
 
-            // after promise fulfilled
-            myFunction().then(
-                function(value) { ... code if successful ... }    <==>    value => doSomething(value)
-                function(error) { ... code if some error ... }  // not necessary if you don't expect any possible error.
-            );
-    AWAIT:
-        Halts all sequential execution until promise has resolved. (Not processing Promises)
-        '.then()' DOES NOT halt further execution.
-        'await' => wait for a promise.
-        'await' can only be used inside an 'async' function.
+A unique feature of JavaScript is its ability to behave asynchronously and run multiple processes seemingly simultaneously. This typically involves [callback functions](#callbacks) which are passed into asynchronous functions as a parameter and execute after the asynchronous code has finished, ensuring that the code in the callback is not run until the first function finishes executing, at which time the callback is immediately executed.
 
-HTML DOM:
+### Callbacks
+
+Callbacks are functions that are passed as an argument to another function, which will execute the passed function as soon as it finishes running. Instead of calling 2 functions back-to-back we could create a callback argument in the first function, and pass the second function in as the callback:
+
+```js
+function myDisplayer(some) {
+    document.getElementById("demo").innerHTML = some;
+}
+
+function myCalculator(num1, num2, myCallback) {
+    let sum = num1 + num2;
+    myCallback(sum);
+}
+
+myCalculator(5, 5, myDisplayer);
+```
+
+### Promises
+
+JavaScript promises link *"producing code"*, code that takes time to run, to *"consuming code"*, code that must wait for a result. Promises have 3 possible states; pending--where the result is undefined, fulfilled--where the result is a value, and rejected--where the result is an error.
+
+```js
+let myPromise = new Promise(function(myResolve, myReject) {
+    /* producing code .*/
+    myResolve();    // when successful
+    myReject();     // when error
+});
+
+myPromise.then(
+    /* consuming code */
+    function(value) { /* code if successful */ },
+    function(error) { /* code if some error */ }
+);
+```
+
+### Async / Await
+
+
+The keywords `async` and `await` are recent additions in the ES6 standard and make promises easier to write. The keyword `async` before a function makes it return a promise:
+
+```js
+async function myFunction() { return "hello"; }
+```
+
+Which is the same as a typical promise declaration:
+
+```js
+function myFunction() { return Promise.resolve("hello"); }
+```
+
+And can be treated identically:
+
+```js
+myFunction().then(
+    function(value) { /* code if successful */ },   // Equivalent: value => doSomething(value)
+    function(error) { /* code if some error */ }    // not necessary if you don't expect any possible error.
+);
+```
+
+Likewise, `await` makes a function **wait** for a promise to be resolved, acting as "consuming code", can only be used inside `async` functions, and will halt the execution of the `async` function until a promise has resolved. This acts differently than `.then()`, which does not stop execution and just executes the function whenever the promise has resolved.
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+## HTML DOM
+
+
     Document Object Model (DOM)
     Form Validation:
         Use the 'required' attribute to prevent an empty form from being sunmitted
@@ -401,3 +450,10 @@ GRAPHICS:
         Multiple built in chart types
     Google Chart:
         Many built in chart types, from simple lines to complex tree maps.
+
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+[guide-img]: https://img.shields.io/badge/Guide-W3Schools-04AA6D
+[guide-url]: https://www.w3schools.com/js/default.asp
+[ref-img]: https://img.shields.io/badge/Reference-W3Schools-04AA6D
+[ref-url]: https://www.w3schools.com/jsref/default.asp
